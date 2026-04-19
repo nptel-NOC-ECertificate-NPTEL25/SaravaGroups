@@ -1,0 +1,26 @@
+[
+  {
+    "id": "rajesh-kumar",
+    "name": "Rajesh Kumar",
+    "location": "Bangalore",
+    "systemLabel": "5kW Residential",
+    "text": "Sarva Solar transformed our energy costs. Our electricity bill dropped from INR 8,000 to roughly INR 800 per month, and the install team kept the whole process smooth.",
+    "rating": 5
+  },
+  {
+    "id": "priya-sharma",
+    "name": "Priya Sharma",
+    "location": "Chennai",
+    "systemLabel": "3kW Residential",
+    "text": "The team handled paperwork, subsidy guidance, and commissioning without us chasing updates. We now save about INR 60,000 every year.",
+    "rating": 5
+  },
+  {
+    "id": "arun-textiles",
+    "name": "Arun Textiles",
+    "location": "Coimbatore",
+    "systemLabel": "50kW Commercial",
+    "text": "Our factory energy costs dropped dramatically and the reporting dashboard makes it easy for our operations team to track returns.",
+    "rating": 5
+  }
+]

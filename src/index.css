@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+
+    --primary: 28 100% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 149 72% 42%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 30 20% 96%;
+    --muted-foreground: 0 0% 40%;
+
+    --accent: 0 0% 10%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 15% 90%;
+    --input: 30 15% 90%;
+    --ring: 28 100% 50%;
+
+    --radius: 0.75rem;
+
+    --solar-orange: 28 100% 50%;
+    --solar-orange-light: 30 100% 95%;
+    --solar-green: 149 72% 42%;
+    --solar-green-light: 149 60% 94%;
+    --solar-dark: 0 0% 10%;
+    --solar-warm: 35 90% 97%;
+    --solar-gradient: linear-gradient(135deg, hsl(28, 100%, 50%), hsl(35, 100%, 55%));
+    --solar-gradient-green: linear-gradient(135deg, hsl(149, 72%, 42%), hsl(149, 72%, 52%));
+    --solar-gradient-dark: linear-gradient(135deg, hsl(0, 0%, 10%), hsl(0, 0%, 18%));
+    --shadow-solar: 0 4px 30px -8px hsl(28 100% 50% / 0.25);
+    --shadow-card: 0 2px 20px -4px hsl(0 0% 0% / 0.08);
+    --shadow-card-hover: 0 8px 40px -8px hsl(0 0% 0% / 0.15);
+
+    --font-display: 'Space Grotesk', sans-serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer components {
+  .solar-gradient-bg {
+    background: var(--solar-gradient);
+  }
+  .solar-gradient-green {
+    background: var(--solar-gradient-green);
+  }
+  .solar-gradient-dark {
+    background: var(--solar-gradient-dark);
+  }
+  .solar-section {
+    @apply px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto;
+  }
+  .solar-card {
+    @apply bg-card rounded-xl border border-border p-6 transition-all duration-300;
+    box-shadow: var(--shadow-card);
+  }
+  .solar-card:hover {
+    box-shadow: var(--shadow-card-hover);
+    transform: translateY(-2px);
+  }
+  .solar-badge {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold;
+    background: hsl(var(--solar-orange-light));
+    color: hsl(var(--solar-orange));
+  }
+  .solar-badge-green {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold;
+    background: hsl(var(--solar-green-light));
+    color: hsl(var(--solar-green));
+  }
+  .text-gradient-solar {
+    background: var(--solar-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+@layer utilities {
+  .hover-lift {
+    @apply transition-all duration-300;
+  }
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-card-hover);
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "companyName": "Sarva Solar Power",
+  "brandName": "Sarva Solar",
+  "tagline": "Powering a sustainable future",
+  "phone": "+91 98765 43210",
+  "phoneE164": "+919876543210",
+  "email": "info@sarvasolar.com",
+  "whatsappNumber": "919876543210",
+  "address": {
+    "line1": "123 Solar Park, Whitefield",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560066",
+    "country": "India"
+  },
+  "serviceAreas": [
+    "Bangalore",
+    "Chennai",
+    "Hyderabad",
+    "Kochi",
+    "Mysore",
+    "Coimbatore",
+    "Pune",
+    "Mumbai",
+    "Delhi"
+  ],
+  "support": {
+    "responseTimeHours": 24
+  },
+  "hero": {
+    "annualSavingsHighlight": 100000,
+    "monthlySavingsExample": 2847,
+    "stats": [
+      {
+        "label": "Installations",
+        "value": "500+",
+        "icon": "zap"
+      },
+      {
+        "label": "Customer Savings",
+        "value": "INR 12Cr+",
+        "icon": "trending-up"
+      },
+      {
+        "label": "Warranty",
+        "value": "25 Yr",
+        "icon": "shield"
+      }
+    ]
+  }
+}

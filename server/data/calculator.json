@@ -1,0 +1,56 @@
+{
+  "defaultBill": 3000,
+  "defaultCity": "Bangalore",
+  "cities": [
+    {
+      "name": "Bangalore",
+      "state": "Karnataka",
+      "costPerUnit": 8
+    },
+    {
+      "name": "Chennai",
+      "state": "Tamil Nadu",
+      "costPerUnit": 7.5
+    },
+    {
+      "name": "Hyderabad",
+      "state": "Telangana",
+      "costPerUnit": 7
+    },
+    {
+      "name": "Mumbai",
+      "state": "Maharashtra",
+      "costPerUnit": 9
+    },
+    {
+      "name": "Delhi",
+      "state": "Delhi",
+      "costPerUnit": 6
+    },
+    {
+      "name": "Kochi",
+      "state": "Kerala",
+      "costPerUnit": 7
+    },
+    {
+      "name": "Pune",
+      "state": "Maharashtra",
+      "costPerUnit": 9
+    },
+    {
+      "name": "Coimbatore",
+      "state": "Tamil Nadu",
+      "costPerUnit": 7.5
+    },
+    {
+      "name": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "costPerUnit": 7
+    },
+    {
+      "name": "Ahmedabad",
+      "state": "Gujarat",
+      "costPerUnit": 6
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "whitefield-residence",
+    "title": "Whitefield Residence",
+    "location": "Bangalore",
+    "capacityKw": 5,
+    "type": "Residential",
+    "annualSavings": 72000,
+    "summary": "Grid-tied rooftop system with app-based monitoring and net metering support."
+  },
+  {
+    "id": "indiranagar-villa",
+    "title": "Indiranagar Villa",
+    "location": "Bangalore",
+    "capacityKw": 8,
+    "type": "Residential",
+    "annualSavings": 115000,
+    "summary": "Hybrid solar setup designed for daytime self-consumption with backup readiness."
+  },
+  {
+    "id": "it-park-office",
+    "title": "IT Park Office",
+    "location": "Chennai",
+    "capacityKw": 50,
+    "type": "Commercial",
+    "annualSavings": 700000,
+    "summary": "Commercial rooftop deployment with multi-inverter layout and remote production tracking."
+  },
+  {
+    "id": "textile-factory",
+    "title": "Textile Factory",
+    "location": "Coimbatore",
+    "capacityKw": 200,
+    "type": "Industrial",
+    "annualSavings": 2800000,
+    "summary": "Large-scale industrial installation designed to offset peak daytime manufacturing demand."
+  },
+  {
+    "id": "hospital-complex",
+    "title": "Hospital Complex",
+    "location": "Hyderabad",
+    "capacityKw": 75,
+    "type": "Commercial",
+    "annualSavings": 1050000,
+    "summary": "Critical-load solar design with high-availability monitoring for a healthcare campus."
+  },
+  {
+    "id": "farmhouse-estate",
+    "title": "Farmhouse Estate",
+    "location": "Mysore",
+    "capacityKw": 10,
+    "type": "Residential",
+    "annualSavings": 144000,
+    "summary": "Premium residential system with solar generation tuned for seasonal occupancy."
+  },
+  {
+    "id": "shopping-mall",
+    "title": "Shopping Mall",
+    "location": "Kochi",
+    "capacityKw": 150,
+    "type": "Commercial",
+    "annualSavings": 2100000,
+    "summary": "High-capacity installation with performance dashboards for facility operators."
+  },
+  {
+    "id": "apartment-complex",
+    "title": "Apartment Complex",
+    "location": "Bangalore",
+    "capacityKw": 25,
+    "type": "Residential",
+    "annualSavings": 360000,
+    "summary": "Common-area solar deployment reducing shared electricity costs for residents."
+  }
+]

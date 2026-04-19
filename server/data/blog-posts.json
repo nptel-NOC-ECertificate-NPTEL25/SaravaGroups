@@ -1,0 +1,50 @@
+[
+  {
+    "id": "solar-subsidy-guide-2026",
+    "title": "Complete Guide to Solar Subsidy in India 2025-26",
+    "excerpt": "Everything homeowners need to know about PM Surya Ghar Yojana, eligibility, and the documentation needed to claim solar subsidies.",
+    "publishedAt": "2026-03-15",
+    "readTimeMinutes": 8,
+    "category": "Subsidy"
+  },
+  {
+    "id": "five-kw-price-breakdown",
+    "title": "5kW Solar System Price in India: Cost Breakdown",
+    "excerpt": "A practical breakdown of module, inverter, mounting, installation, and subsidy-adjusted pricing for a 5kW system.",
+    "publishedAt": "2026-03-10",
+    "readTimeMinutes": 6,
+    "category": "Pricing"
+  },
+  {
+    "id": "net-metering-benefits",
+    "title": "Net Metering in India: How It Works and Why It Matters",
+    "excerpt": "How exported solar energy gets credited, what DISCOM approvals look like, and what homeowners should plan for before installation.",
+    "publishedAt": "2026-03-05",
+    "readTimeMinutes": 5,
+    "category": "Technology"
+  },
+  {
+    "id": "roi-calculator-explained",
+    "title": "Solar Panel ROI Calculator: When Will You Break Even?",
+    "excerpt": "A closer look at the variables that shape solar payback across residential and commercial projects in India.",
+    "publishedAt": "2026-02-28",
+    "readTimeMinutes": 7,
+    "category": "Finance"
+  },
+  {
+    "id": "best-panels-indian-climate",
+    "title": "Best Solar Panels for Indian Climate in 2026",
+    "excerpt": "What to look for in modules, warranties, heat tolerance, and long-term degradation when evaluating solar panels for Indian weather.",
+    "publishedAt": "2026-02-20",
+    "readTimeMinutes": 10,
+    "category": "Technology"
+  },
+  {
+    "id": "commercial-solar-business-guide",
+    "title": "Commercial Solar Installation: A Practical Business Guide",
+    "excerpt": "How businesses evaluate energy offset, tax incentives, and operating margin improvements before investing in commercial solar.",
+    "publishedAt": "2026-02-15",
+    "readTimeMinutes": 9,
+    "category": "Commercial"
+  }
+]
